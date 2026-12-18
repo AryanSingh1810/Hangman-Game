@@ -1,0 +1,5 @@
+# Hangman Game - CodeAlpha Python Programming Internship (Task 1)
+# No external third-party packages are required.
+# This project uses only Python standard library modules:
+# - tkinter (GUI)
+# - random (random word selection)
